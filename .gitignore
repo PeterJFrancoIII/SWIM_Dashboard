@@ -1,0 +1,23 @@
+# Build output
+target/
+
+# Dashboard runtime data (generated JSONL)
+dashboard-data/
+
+# Local logs
+log/
+*.log
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+cacerts
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
